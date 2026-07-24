@@ -1,3 +1,4 @@
+// --- Menu Mobile Toggle ---
 const menuBtn = document.getElementById("menu-btn");
 const navLinks = document.getElementById("nav-links");
 const menuBtnIcon = menuBtn.querySelector("i");
@@ -14,12 +15,14 @@ navLinks.addEventListener("click", (e) => {
   menuBtnIcon.setAttribute("class", "ri-menu-line");
 });
 
+// --- Animações do ScrollReveal ---
 const scrollRevealOption = {
   origin: "bottom",
   distance: "50px",
   duration: 1000,
 };
 
+// Header
 ScrollReveal().reveal(".header__image img", {
   ...scrollRevealOption,
   origin: "right",
@@ -37,11 +40,13 @@ ScrollReveal().reveal(".header__btns", {
   delay: 1500,
 });
 
+// Destinations
 ScrollReveal().reveal(".destination__card", {
   ...scrollRevealOption,
   interval: 500,
 });
 
+// Showcase
 ScrollReveal().reveal(".showcase__image img", {
   ...scrollRevealOption,
   origin: "left",
@@ -59,6 +64,7 @@ ScrollReveal().reveal(".showcase__btn", {
   delay: 1500,
 });
 
+// Banner & Discover
 ScrollReveal().reveal(".banner__card", {
   ...scrollRevealOption,
   interval: 500,
@@ -69,8 +75,17 @@ ScrollReveal().reveal(".discover__card", {
   interval: 500,
 });
 
+// --- Configuração do Carrossel (Swiper) ---
 const swiper = new Swiper(".swiper", {
-  slidesPerView: 3,
+  slidesPerView: 1,
   spaceBetween: 20,
-  loop: true,
+  loop: false, // Desativado para evitar o aviso no console de falta de slides
+  breakpoints: {
+    640: {
+      slidesPerView: 2,
+    },
+    1024: {
+      slidesPerView: 3,
+    },
+  },
 });
