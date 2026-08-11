@@ -162,7 +162,7 @@ header::before {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background-image: url("assets/ilhakame_banner.svg");
+  background-image: url("ilhakame_banner.svg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;

@@ -7,13 +7,46 @@
       name="description"
       content="Aprenda as técnicas e a filosofia da Escola do Mestre Kame (Kame-Senryū) em Dragon Ball."
     />
-    <link rel="stylesheet" href="assets/remixicon.css" />
-    <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="styles.css" />
+
+    <!-- 1. Preconnect para servidores de fontes externas (acelera conexões DNS/TLS) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- 2. Remixicon de forma assíncrona / não-bloqueante -->
+    <link
+      rel="stylesheet"
+      href="assets/remixicon/remixicon.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="assets/remixicon/remixicon.css" />
+    </noscript>
+
+    <!-- 3. Swiper CSS de forma assíncrona / não-bloqueante -->
+    <link
+      rel="stylesheet"
+      href="assets/swiper-bundle.min.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
+    </noscript>
+
+    <!-- 4. CSS principal (deve permanecer síncrono para evitar flash de conteúdo sem estilo) -->
+    <link rel="stylesheet" href="assets/styles.css" />
+
     <link
       rel="shortcut icon"
-      href="./assets/kameicon.png"
+      href="./assets/images/kameicon.png"
       type="image/x-icon"
+    />
+    <link
+      rel="preload"
+      href="assets/ilhakame_banner.svg"
+      as="image"
+      type="image/webp"
     />
     <title>Escola do Kame</title>
   </head>
@@ -56,7 +89,12 @@
             </div>
           </div>
           <div class="header__image">
-            <img src="assets/simbolokame_final.webp" alt="header" />
+            <img
+              src="assets/images/simbolokame_final.webp"
+              alt="header"
+              width="275"
+              height="355"
+            />
           </div>
         </div>
       </header>
@@ -68,7 +106,12 @@
         </p>
         <div class="destination__grid">
           <div class="destination__card">
-            <img src="assets/kamehameha.webp" alt="destination" />
+            <img
+              src="assets/images/kamehameha.webp"
+              alt="kamehamera"
+              width="271"
+              height="153"
+            />
             <div class="destination__card__details">
               <div>
                 <h2>Kamehameha</h2>
@@ -81,7 +124,12 @@
             </div>
           </div>
           <div class="destination__card">
-            <img src="assets/mafubakame.webp" alt="destination" />
+            <img
+              src="assets/images/mafubakame.webp"
+              alt="mafuba"
+              width="271"
+              height="153"
+            />
             <div class="destination__card__details">
               <div>
                 <h2>Mafuba</h2>
@@ -94,7 +142,12 @@
             </div>
           </div>
           <div class="destination__card">
-            <img src="assets/zasoken.webp" alt="destination" />
+            <img
+              src="assets/images/zasoken.webp"
+              alt="zasoken"
+              width="271"
+              height="153"
+            />
             <div class="destination__card__details">
               <div>
                 <h2>Zanzoken</h2>
@@ -168,7 +221,12 @@
 
       <section class="section__container showcase__container" id="sobre">
         <div class="showcase__image">
-          <img src="assets/mestrekame.webp" alt="showcase" />
+          <img
+            src="assets/images/mestrekame.webp"
+            alt="mestrekame"
+            width="275"
+            height="374"
+          />
         </div>
         <div class="showcase__content">
           <h3>Quem é Mestre Kame ??</h3>
@@ -287,7 +345,12 @@
                   </p>
                 </div>
                 <div class="client__details">
-                  <img src="assets/perfilGoku.webp" alt="client" />
+                  <img
+                    src="assets/images/perfilGoku.webp"
+                    alt="goku"
+                    width="100"
+                    height="100"
+                  />
                   <div>
                     <h2>Goku</h2>
                   </div>
@@ -312,7 +375,12 @@
                   </p>
                 </div>
                 <div class="client__details">
-                  <img src="assets/kurilinPerfil.webp" alt="client" />
+                  <img
+                    src="assets/images/kurilinPerfil.webp"
+                    alt="kurilin"
+                    width="100"
+                    height="100"
+                  />
                   <div>
                     <h2>Kurilin</h2>
                   </div>
@@ -336,7 +404,12 @@
                   </p>
                 </div>
                 <div class="client__details">
-                  <img src="assets/yanchaPerfil.webp" alt="client" />
+                  <img
+                    src="assets/images/yanchaPerfil.webp"
+                    alt="yancha"
+                    width="100"
+                    height="100"
+                  />
                   <div>
                     <h2>Yancha</h2>
                   </div>
@@ -458,6 +531,6 @@
 
     <script src="assets/scrollreveal.js" defer></script>
     <script src="assets/swiper-bundle.min.js" defer></script>
-    <script src="main.js" defer></script>
+    <script src="assets/main.js" defer></script>
   </body>
 </html>
