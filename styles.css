@@ -5,7 +5,7 @@
   --primary-color-dark: #1544f1;
   --primary-color-black: #000000;
   --text-dark: #0a0a0a;
-  --text-light: #737373;
+  --text-light: #010101;
   --extra-light: #f3f4f6;
   --white: #ffffff;
   --max-width: 1200px;
@@ -162,7 +162,7 @@ header::before {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background-image: url("assets/ilhakame_banner.jpg");
+  background-image: url("assets/ilhakame_banner.svg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
